@@ -1,6 +1,4 @@
 
-
-# EXTRACTING FRAMES FROM VIDEOS FOR CONVERSION 
 **The Baird Encoder currently cannot read from video files, such as .mp4.**
 
 If you wish to convert videos to an audio format, there's a way you can do this (although it requires you to have a video editor that can export individual frames). If you don't have one, both VirtualDub and [VirtualDub2](http://www.virtualdub2.com/) can export image frames, and the programs are both freeware.
