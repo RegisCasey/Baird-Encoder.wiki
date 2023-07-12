@@ -3,13 +3,13 @@
 # EXTRACTING FRAMES FROM VIDEOS FOR CONVERSION 
 **The Baird Encoder currently cannot read from video files, such as .mp4.**
 
-If you wish to convert videos to an audio format, there's a way you can do this. Although it requires you to have a video editor that can export individual frames. If you don't have one, both VirtualDub and [VirtualDub2](http://www.virtualdub2.com/) can export image frames, and the programs are both freeware.
+If you wish to convert videos to an audio format, there's a way you can do this (although it requires you to have a video editor that can export individual frames). If you don't have one, both VirtualDub and [VirtualDub2](http://www.virtualdub2.com/) can export image frames, and the programs are both freeware.
 
 I'm going to be covering this using VirtualDub2, but the idea is similar for various other video editors
 
 **For these tutorials, we are converting the video to a 64x68 image size at 30fps. PLEASE BE AWARE THAT .WAV DOES NOT SUPPORT THIS RESOLUTION AT SUCH FRAME RATES, and these images will need to be compiled as a .sld file.**
 
-##VirtualDub2
+## VirtualDub2
 
 To get started, open your video in **VirtualDub2**, it should look something like this:
 
