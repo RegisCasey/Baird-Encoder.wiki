@@ -5,7 +5,7 @@ If you wish to convert videos to an audio format, there's a way you can do this 
 
 I'm going to be covering this using VirtualDub2, but the idea is similar for various other video editors
 
-**For these tutorials, we are converting the video to a 64x68 image size at 30fps. PLEASE BE AWARE THAT .WAV DOES NOT SUPPORT THIS RESOLUTION AT SUCH FRAME RATES, and these images will need to be compiled as a .sld file.**
+**For these tutorials, we are converting the video to a 64x68 image size at 30fps. PLEASE BE AWARE THAT .WAV DOES NOT SUPPORT THIS RESOLUTION AT SUCH FRAME RATES, and these images will need to be compiled as a .sld file. (Available starting on V1)**
 
 ## VirtualDub2
 
