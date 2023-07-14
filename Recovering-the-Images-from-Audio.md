@@ -20,6 +20,8 @@ Cons:
 
 Regis' [Baird Decoder](https://github.com/RegisCasey/Baird-Decoder) can also build image files from audio samples, and save each frame as a `.bmp` file.
 
+**For .wav files, the Baird Decoder can only support mono .wav files.**
+
 ![image](https://user-images.githubusercontent.com/138264475/251069393-945974f8-39a0-4c5e-92d9-dc114a03a525.png)
 
 Pros of **Baird Decoder**:
